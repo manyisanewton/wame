@@ -1,0 +1,64 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: default;
+}
+
+.content {
+    padding: 2rem;
+}
+
+@keyframes intense-shake {
+  0%, 25%, 100% { transform: translate(0, 0) rotate(0) scale(1); }
+
+  2%  { transform: translate(-10px, -5px) rotate(-18deg) scale(1.1); }
+  4%  { transform: translate(10px, 5px) rotate(18deg) scale(1.0); }
+  6%  { transform: translate(-8px, -4px) rotate(-15deg) scale(1.1); }
+  8%  { transform: translate(8px, 4px) rotate(15deg) scale(1.0); }
+  10% { transform: translate(-6px, -2px) rotate(-10deg); }
+  12% { transform: translate(6px, 2px) rotate(10deg); }
+  14% { transform: translate(-4px, -1px) rotate(-8deg); }
+  16% { transform: translate(4px, 1px) rotate(8deg); }
+  18% { transform: translate(-2px, 0) rotate(-4deg); }
+  20% { transform: translate(2px, 0) rotate(4deg); }
+  
+  22% { transform: translate(0, 0) rotate(0); }
+}
+
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 50;
+    background-color: #25D366;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    text-decoration: none;
+    
+    animation: intense-shake 10s infinite;
+    
+    transition: transform 0.3s ease-in-out;
+}
+
+.whatsapp-button:hover {
+    transform: scale(1.15); 
+    animation-play-state: paused;
+}
+
+.link-cursor {
+    cursor: pointer;
+}
